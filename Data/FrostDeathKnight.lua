@@ -20,6 +20,16 @@ local function entry(opts)
 end
 
 local items = {
+  [237828] = entry({
+    name = "Spellbreaker's March",
+    slot = "Boots",
+    drop = "Crafting/ Misc",
+    source = "Wowhead",
+    wowhead = "overall",
+    rank = RANK.BIS,
+    note = nil,
+    priority = true,
+  }),
   [237834] = entry({
     name = "Spellbreaker's Bracers",
     slot = "Wrist",
@@ -33,12 +43,12 @@ local items = {
   [251136] = entry({
     name = "Signet of Snarling Servitude",
     slot = "Ring",
-    drop = "Xathuux the Annihilator",
+    drop = "Murder Row",
     source = "Wowhead",
-    wowhead = "mythic",
-    rank = RANK.STRONG,
+    wowhead = "overall",
+    rank = RANK.BIS,
     note = nil,
-    priority = nil,
+    priority = true,
   }),
   [251218] = entry({
     name = "Taz'Rah's Cosmic Edge",
@@ -49,16 +59,6 @@ local items = {
     rank = RANK.STRONG,
     note = nil,
     priority = nil,
-  }),
-  [251513] = entry({
-    name = "Loa Worshiper's Band",
-    slot = "Ring",
-    drop = "Crafting/ Misc",
-    source = "Wowhead",
-    wowhead = "overall",
-    rank = RANK.BIS,
-    note = nil,
-    priority = true,
   }),
   [252258] = entry({
     name = "Sickening Signet of Atroxus",
@@ -82,18 +82,8 @@ local items = {
   }),
   [268209] = entry({
     name = "Aman'muso, Warlord's Vengeance",
-    slot = "Offhand",
+    slot = "Weapon",
     drop = "The Coiled Altar",
-    source = "Wowhead",
-    wowhead = "overall",
-    rank = RANK.BIS,
-    note = nil,
-    priority = true,
-  }),
-  [268249] = entry({
-    name = "Vile Alchemist's Band",
-    slot = "Ring",
-    drop = "Vashnik the Malignant",
     source = "Wowhead",
     wowhead = "overall",
     rank = RANK.BIS,
@@ -114,16 +104,6 @@ local items = {
     name = "Girdle of Toxic Regret",
     slot = "Belt",
     drop = "The Coiled Altar",
-    source = "Wowhead",
-    wowhead = "overall",
-    rank = RANK.BIS,
-    note = nil,
-    priority = true,
-  }),
-  [268260] = entry({
-    name = "Scaled Fiend's Warboots",
-    slot = "Boots",
-    drop = "Vashnik the Malignant",
     source = "Wowhead",
     wowhead = "overall",
     rank = RANK.BIS,
@@ -220,6 +200,16 @@ local items = {
     note = nil,
     priority = nil,
   }),
+  [281029] = entry({
+    name = "Band of the Swarmcaller",
+    slot = "Ring",
+    drop = "Kith'ix",
+    source = "Wowhead",
+    wowhead = "overall",
+    rank = RANK.BIS,
+    note = nil,
+    priority = true,
+  }),
 }
 
 BiSPulseData:Register("DEATHKNIGHT", 2, {
@@ -227,7 +217,7 @@ BiSPulseData:Register("DEATHKNIGHT", 2, {
   specName = "Frost",
   patch = "12.1",
   season = "Midnight Season 2",
-  updated = "2026-09-06",
+  updated = "2026-12-07",
   primarySource = "Wowhead",
   guides = {
     wowhead = "https://www.wowhead.com/guide/classes/death-knight/frost/bis-gear",

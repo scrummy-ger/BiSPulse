@@ -20,16 +20,6 @@ local function entry(opts)
 end
 
 local items = {
-  [159304] = entry({
-    name = "Goldfeather Boots",
-    slot = "Boots",
-    drop = "Kings' Rest",
-    source = "Wowhead",
-    wowhead = "overall",
-    rank = RANK.BIS,
-    note = nil,
-    priority = true,
-  }),
   [159617] = entry({
     name = "Lustrous Golden Plumage",
     slot = "Trinket",
@@ -130,16 +120,6 @@ local items = {
     note = nil,
     priority = true,
   }),
-  [270173] = entry({
-    name = "Zul'jin's Guillotine Technique",
-    slot = "",
-    drop = "The Coiled Altar",
-    source = "Wowhead",
-    wowhead = "raid",
-    rank = RANK.STRONG,
-    note = nil,
-    priority = nil,
-  }),
   [270175] = entry({
     name = "Voracious Heart of Ula'tek",
     slot = "",
@@ -200,6 +180,26 @@ local items = {
     note = nil,
     priority = true,
   }),
+  [272240] = entry({
+    name = "Miststalker's Striders",
+    slot = "Boots",
+    drop = "Mythical Soul Fragment ( Labyrinth of Kindo'jan )",
+    source = "Wowhead",
+    wowhead = "overall",
+    rank = RANK.BIS,
+    note = nil,
+    priority = true,
+  }),
+  [281215] = entry({
+    name = "Twisted Horror's Tendril",
+    slot = "",
+    drop = "The Unbinding of Kith'ix",
+    source = "Wowhead",
+    wowhead = "raid",
+    rank = RANK.STRONG,
+    note = nil,
+    priority = nil,
+  }),
 }
 
 BiSPulseData:Register("MONK", 1, {
@@ -207,7 +207,7 @@ BiSPulseData:Register("MONK", 1, {
   specName = "Brewmaster",
   patch = "12.1",
   season = "Midnight Season 2",
-  updated = "2026-09-06",
+  updated = "2026-12-07",
   primarySource = "Wowhead",
   guides = {
     wowhead = "https://www.wowhead.com/guide/classes/monk/brewmaster/bis-gear",
